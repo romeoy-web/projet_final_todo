@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+
+{% block title %}Liste des tâches{% endblock %}
+
+{% block content %}
+<h2>Liste des tâches</h2>
+
+{% if taches %}
+    <ul>
+    {% for t in taches %}
+        <li>
+            <strong>{{ t.titre }}</strong>
+            {% if t.termine %}<em> (terminée)</em>{% endif %}<br>
+            <small>Créée le {{ t.cree_le|date:"Y-m-d H:i" }}</small>
+            {% if t.description %}
+                <p>{{ t.description }}</p>
+            {% endif %}
+            <a href="{% url 'modifier_tache' t.id %}">Modifier</a> |
+            <a href="{% url 'supprimer_tache' t.id %}">Supprimer</a>
+        </li>
+    {% endfor %}
+    </ul>
+{% else %}
+    <p>Aucune tâche.</p>
+{% endif %}
+{% endblock %}

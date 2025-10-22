@@ -1,0 +1,113 @@
+/* === style.css === */
+
+/* Global */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f9fa;
+    margin: 0;
+    padding: 0;
+}
+
+/* Conteneur central */
+main {
+    max-width: 800px;
+    margin: 40px auto;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Titres */
+h1, h2 {
+    text-align: center;
+    color: #333;
+}
+
+/* Navigation */
+header {
+    text-align: center;
+    padding: 15px 0;
+    background-color: #004aad;
+    color: white;
+}
+
+header nav a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 10px;
+    font-weight: bold;
+}
+
+header nav a:hover {
+    text-decoration: underline;
+}
+
+/* Listes */
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+li {
+    background-color: #f0f0f0;
+    margin: 10px 0;
+    padding: 10px;
+    border-radius: 6px;
+}
+
+/* Liens et boutons */
+a, button {
+    display: inline-block;
+    margin-top: 5px;
+    padding: 6px 12px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 14px;
+    transition: background 0.2s;
+}
+
+/* Boutons principaux */
+button, input[type="submit"] {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover, input[type="submit"]:hover {
+    background-color: #0056b3;
+}
+
+/* Bouton annuler ou neutre */
+a[href*="liste_taches"] {
+    background-color: #6c757d;
+    color: white;
+}
+
+a[href*="liste_taches"]:hover {
+    background-color: #5a6268;
+}
+
+/* Formulaires */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input, textarea {
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    width: 100%;
+}
+
+footer {
+    text-align: center;
+    font-size: 0.85em;
+    color: #777;
+    padding: 10px 0;
+    margin-top: 40px;
+}
